@@ -1,0 +1,62 @@
+[
+  {
+    "product_id": "ELEC-9920",
+    "category": "Electronics",
+    "name": "VoltMax 15-inch Laptop",
+    "brand": "TechNova",
+    "price": 1299.99,
+    "inventory": {
+      "warehouse_id": "WH-01",
+      "stock_level": 45
+    },
+    "specifications": {
+      "voltage": "110V-240V",
+      "battery_life": "12 hours",
+      "processor": "Octa-Core 3.2GHz",
+      "warranty": {
+        "period_months": 24,
+        "type": "Manufacturer Limited"
+      }
+    },
+    "tags": ["gaming", "high-performance", "usb-c"]
+  },
+  {
+    "product_id": "CLOT-4431",
+    "category": "Clothing",
+    "name": "Urban Explorer Parka",
+    "brand": "EverThread",
+    "price": 185.00,
+    "variants": [
+      {
+        "size": "M",
+        "colors": ["Midnight Blue", "Forest Green"],
+        "sku": "UEP-M-01"
+      },
+      {
+        "size": "L",
+        "colors": ["Midnight Blue", "Slate Grey"],
+        "sku": "UEP-L-02"
+      }
+    ],
+    "material": ["Recycled Polyester", "Down Insulation"],
+    "care_instructions": "Machine wash cold, tumble dry low"
+  },
+  {
+    "product_id": "GROC-1102",
+    "category": "Groceries",
+    "name": "Organic Almond Milk",
+    "brand": "PureNature",
+    "price": 4.50,
+    "is_perishable": true,
+    "batch_info": {
+      "expiry_date": "2026-06-15",
+      "storage_temp": "4°C"
+    },
+    "nutritional_info": {
+      "serving_size": "240ml",
+      "calories": 60,
+      "allergens": ["Tree Nuts"],
+      "vitamins": ["Vitamin E", "Calcium", "Vitamin D2"]
+    }
+  }
+]
